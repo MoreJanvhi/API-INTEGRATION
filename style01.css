@@ -1,0 +1,29 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background: -moz-radial-gradient(to right,#74ed74,teal);
+    padding: 30px;
+    margin: 0;
+}
+.container{
+    margin: auto;
+    max-width: 400px;
+    background-color: rgb(54, 127, 150);
+    padding: 40px;
+    border-radius: 20px;
+    color:whitesmoke;
+}
+input button{
+    padding: 10px;
+    margin: 10px;
+    font-size: 18px;
+    color: darkgreen;
+}
+.weather-info{
+    margin-top: 20px;
+}
+@media (max-width: 400px) {
+    .container {
+        width: 95%;
+    }
+}
